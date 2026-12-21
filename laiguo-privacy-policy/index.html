@@ -262,7 +262,7 @@
 <h3 id="2.-我们不收集你的数据">2. 我们不收集你的数据</h3>
 <p>「来过」没有账号、广告、统计分析服务、开发者服务器或第三方崩溃上报 SDK。你的位置、路线、心得、封存的信和设置保存在你的设备上；如果你开启 iCloud 同步，它们还会保存在你自己的 iCloud 私有数据库里。开发者无法读取这些数据，它们也不会用于跨 App 或网站的跟踪。</p>
 <h3 id="3.-定位与路线">3. 定位与路线</h3>
-<p>只有在你点「开始记录」并允许使用位置后，「来过」才会记录定位。开启后，锁屏或切到其他 App 时会继续记录，系统会显示定位指示，你可以随时暂停。如果你在同一个地方停留约一小时，App 会暂停 GPS 以省电，离开后自动接着记录。</p>
+<p>只有在你点「开始记录」并允许使用位置后，「来过」才会记录定位。开启后，锁屏或切到其他 App 时会继续记录，系统会显示定位指示，你可以随时暂停。如果你在同一个地方停留约一小时，App 会暂停 GPS，改用约 100 米精度的粗略定位以省电；离开约 200 米后自动恢复正常记录。这项可以在「设置 → 实验室」中关闭。</p>
 <p>记录内容包括每个定位点的经纬度、时间、定位精度，以及系统提供时的速度、海拔和方向。这些数据保存在 App 的本机存储中，用于在地图上显示路线、回放和生成导出内容。日历里的时间线、城市和报告（时间分配、出行方式、常待的地方等）也只在本机根据这些记录计算。</p>
 <p>你给行程写的心得、每日一句、在地图上添加的标记，以及识别出的城市名，也保存在本机。移除定位路线时，心得会一并删除。</p>
 <p>记录中，锁屏和灵动岛的实时活动会显示本次距离、用时和所在城市；桌面和锁屏小组件会显示今天的距离。这些内容在你的设备上显示，锁屏状态下旁人也可能看到。你可以在系统设置中关闭「来过」的实时活动，或移除小组件。</p>
@@ -305,7 +305,7 @@
 <h3 id="2.-We-do-not-collect-your-data">2. We do not collect your data</h3>
 <p>Ever Here has no account, advertising, analytics service, developer server or third-party crash-reporting SDK. Your locations, routes, notes, sealed letters and settings are stored on your device and, if you turn on iCloud Sync, in your own private iCloud database. The developer cannot read this data, and it is not used to track you across apps or websites.</p>
 <h3 id="3.-Location-and-routes">3. Location and routes</h3>
-<p>Ever Here records location only after you tap Start Recording and allow location access. While recording is on, it continues when the screen is locked or another app is open; iOS shows a location indicator, and you can pause at any time. If you stay in one place for about an hour, the app pauses GPS to save battery and resumes recording when you leave.</p>
+<p>Ever Here records location only after you tap Start Recording and allow location access. While recording is on, it continues when the screen is locked or another app is open; iOS shows a location indicator, and you can pause at any time. If you stay in one place for about an hour, the app pauses GPS and switches to coarse location (about 100 m) to save battery, then resumes full recording once you move about 200 m away. You can turn this off in Settings → Lab.</p>
 <p>Each recorded point stores latitude, longitude, time and accuracy, plus speed, altitude and course when iOS provides them. This data is stored locally to show, replay and export your routes. The calendar's timeline, cities and report (where your time went, travel modes, places you stayed most) are also worked out on the device only.</p>
 <p>Notes you write for trips, daily lines, pins you add to the map and the city names the app looks up are also stored on your device. Removing your routes also deletes the notes.</p>
 <p>While recording, a Live Activity on the Lock Screen and in the Dynamic Island shows the distance, time and current city; Home and Lock Screen widgets show today's distance. These appear on your device and may be visible to others when it is locked. You can turn off Ever Here's Live Activities in iOS Settings or remove the widgets.</p>
